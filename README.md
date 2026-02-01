@@ -2,6 +2,8 @@
 
 A simple web application to download TikTok videos as MP4 or extract audio as MP3.
 
+![Screenshot](screenshot.png)
+
 ## Features
 
 - Download TikTok videos in HD quality (no watermark)
